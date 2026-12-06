@@ -2,7 +2,7 @@
 **Candidate Name:** Rakshit Verma
 **Institution & Roll Identifier:** VIT Bhopal | 23BCE10352
 **GitHub Repository Link:** https://github.com/RakshitV-12/yubi-challenge-rakshit-verma-problem5
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Target Commit Hash:** 471ef5e5a72350950d7448a5866518e09b5ae495
  
 ## 1. Problem Definition
 Institutional wealth platforms must manage heterogeneous client mandates through market regimes, credit downgrades, liquidity limits and cashflow shocks without a single unsuitable trade or compliance breach. We build a decoupled multi-agent system managing **50 client accounts** over **504 trading days (25,200 account-days)** with zero breaches, exact accounting and adversarial resilience.
