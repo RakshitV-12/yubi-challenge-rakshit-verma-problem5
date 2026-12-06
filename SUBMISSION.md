@@ -1,7 +1,7 @@
 **Submission Header:** Problem 5 – Autonomous Portfolio Management System
 **Candidate Name:** Rakshit Verma
 **Institution & Roll Identifier:** VIT Bhopal | 23BCE10352
-**GitHub Repository Link:** [URL]
+**GitHub Repository Link:** https://github.com/RakshitV-12/yubi-challenge-rakshit-verma-problem5
 **Target Commit Hash:** [Exact 7-to-40 character SHA]
  
 ## 1. Problem Definition
